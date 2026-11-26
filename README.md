@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/masoplek1011/u-motasimfuad-rename-the-planet-094b0369/rank.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
 [![reward](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/masoplek1011/u-motasimfuad-rename-the-planet-094b0369/reward.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
 
-One funny line that renames Saturn "The Pool Toy" — because it is the only planet light enough to float in a bathtub, if you can find a tub that big.
+One funny line that renames Saturn "The Pool Toy" — because it is less dense than water, so the ringed giant would bob across the waves like a giant inflatable duck.
 
 ## Run it
 

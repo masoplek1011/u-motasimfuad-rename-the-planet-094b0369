@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const LINE =
-  "Saturn is now 'The Pool Toy' — the only planet light enough to float in a bathtub, if you can find a tub that big.";
+  "Saturn is now 'The Pool Toy' — less dense than water, so the ringed giant would bob across the waves like a giant inflatable duck.";
 
 if (LINE.length < 1 || LINE.length > 200 || LINE.trim().length === 0) {
   process.exit(1);
